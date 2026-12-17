@@ -33,7 +33,7 @@ Every value is tagged **measured**, **estimated**, **simulated** or **predicted*
 
 ## Architecture
 
-See `docs/AQUA-TWIN\_architecture.png`.
+![AQUA-TWIN architecture](digitwin%20architectural%20diagram.png)
 
 ## Limits
 
